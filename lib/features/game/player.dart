@@ -69,7 +69,7 @@ class Player extends Entity {
 
     game.deleteAt(oldPos);
     game.spawnAt(this, newPos);
-    game.spawnAt(PlayerTail(game: game), oldPos);
+    if (game.points > 0) game.spawnAt(PlayerTail(game: game), oldPos);
     if (willSpawnPoint) game.spawnPoint();
     print("${newPos} ${oldPos - newPos} ${newPos - oldPos}");
   }

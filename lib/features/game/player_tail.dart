@@ -14,7 +14,7 @@ class PlayerTail extends Entity {
 
   @override
   void tick(Command command) {
-    if (id == _playerTrails.first && _playerTrails.length > (game.points + 2)) {
+    if (id == _playerTrails.first && _playerTrails.length > (game.points)) {
       _playerTrails.removeFirst();
       game.deleteAt(position!);
     }
